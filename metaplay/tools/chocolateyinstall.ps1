@@ -8,8 +8,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
     packageName    = $packageName
     unzipLocation  = $toolsDir
-    url64bit       = 'https://github.com/metaplay/cli/releases/download/1.25.0/MetaplayCLI_Windows_x86_64.zip'
-    checksum64     = '92ccb00641d29e7d73ac530b6bcf59d424b9e288cc267e4aab384a3d72f78f3b'
+    url64bit       = 'https://github.com/metaplay/cli/releases/download/1.26.0/MetaplayCLI_Windows_x86_64.zip'
+    checksum64     = '0a0ec540afbe1f82736015931ad7911751f0b34a1b22355adb7b4b9a258ef069'
     checksumType64 = 'sha256'
 }
 
